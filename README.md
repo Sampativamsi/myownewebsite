@@ -619,7 +619,7 @@
       </ul>
     </div>
     <div class="big-seal">
-      <div class="big-seal-text">Sri Krishna Reddy<br>Fertilizer Store<span class="yr">TRUSTED LOCAL SUPPLIER</span></div>
+      <div class="big-seal-text">Sri Krishna Reddy Matlapui<br>Fertilizer Store<span class="yr">TRUSTED LOCAL SUPPLIER</span></div>
     </div>
   </section>
 
